@@ -22,9 +22,9 @@ npm install  및  개발 완료
 
 스터디 시간 동안:  일정 공유 및 책 읽고 와서  공유
 
-주교재1: 러닝 자바스크립트
+-주교재1: 러닝 자바스크립트
 http://book.naver.com/bookdb/book_detail.nhn?bid=12181869
-주교재2: 자바스크립트 코딩 기법과 핵심 패턴
+-주교재2: 자바스크립트 코딩 기법과 핵심 패턴
 http://www.yes24.com/24/goods/5871083?scode=032&OzSrank=1
 
 
