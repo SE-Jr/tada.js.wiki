@@ -16,7 +16,7 @@
 
 ### 3. config가 필요한가?
 - Model에서 관리하던 상태로 분리하기 애매한 정보들은 config에서 관리
-- `infinite`, `useIndicator`, _container` ... 등등 생성 시 필요한 설정값은 config로 이관
+- `infinite`, `useIndicator`, `_container` ... 등등 생성 시 필요한 설정값은 config로 이관
 - ".slide-wrap" 와 같이 라이브러리 내부에서만 자체적으로 사용하는 상수값들은 consts로 이관 
 - state는 캐러셀의 변경되는 page 관련 상태를 관리 (ex. currentPage)
 
